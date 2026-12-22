@@ -21,7 +21,7 @@
 #include <string.h>
 #include "fm_tx.h"
 
-#define FM_CARRIER_HZ           100000000UL
+#define FM_CARRIER_HZ 100100000UL
 #define MAX_DEV_HZ              65000UL
 #define FM_OUTPUT_SR_HZ         8000U
 #define FM_AUDIO_FIFO_SAMPLES   16384U
